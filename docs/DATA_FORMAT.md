@@ -58,7 +58,6 @@ One record per question.
 | `correct_option` | string | no | Fallback gold when there is no `answer` and no option is marked correct. |
 | `axis` | string | no | Capability axis; results are aggregated by it (see below). |
 | `answer_type` | string | no | Answer type; results are aggregated by it (see below). |
-| `grounding` | string | no | Defaults to `record`; results are aggregated by it. |
 | `evidence_visits` | list of int | no | Visits that hold the evidence. Used only for the evidence diagnostic in the results (whether those visits were in the retrieved memory), not for scoring. |
 | `qid` | string | no | Your identifier of the question, e.g. `T01/axis2/001`. |
 | `patient_id`, `explanation`, `n_evidence_visits` | | no | Kept with the question for reference; not used by the evaluation. |
@@ -105,7 +104,7 @@ For an abstention question, write the expected abstention as the `answer` (e.g. 
 {"qid": "T01/axis2/001", "axis": "2_state_change", "answer_type": "open_current",
  "question": "What is the patient's current metformin dose?", "options": null,
  "answer": "1000 mg twice daily", "checkpoint_visit": 3, "checkpoint_date": "2041-09-15",
- "evidence_visits": [1, 2], "grounding": "record"}
+ "evidence_visits": [1, 2]}
 ```
 
 ## Registering patients

@@ -45,7 +45,6 @@ def build_report(rows: list[dict], meta: dict, usage_totals: dict) -> dict:
         "accuracy_excl_infra": round(scored_pass / scored, 4) if scored else None,
         "by_axis": table("axis"),
         "by_answer_type": table("answer_type"),
-        "by_grounding": table("grounding"),
         "evidence_truncated_count": sum(int(bool(r.get("evidence_truncated")))
                                         for r in rows if r.get("evidence_truncated") is not None),
         "evidence_recall": round(found / reachable, 4) if reachable else None,

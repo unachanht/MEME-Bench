@@ -116,7 +116,7 @@ Timeouts and retry counts are the constants at the top of `memebench/llm_client.
 |---|---|
 | `answers.jsonl` | one row per question: qid, answer, verdict, pass, retrieved visits, `memory_preview` (the MEMORY block), error fields |
 | `answers_partial.jsonl` | answered questions not yet graded; exists while a run is in progress |
-| `report.json` | totals, accuracy, `by_axis`, `by_answer_type`, `by_grounding`, method parameters, models, `memorize_wrapper` (true when memory is built by an LLM), `memorize_failures` and `consolidate_failures` (visits and checkpoints whose memory construction failed; a run with any is reported as not clean and the command exits with status 1) |
+| `report.json` | totals, accuracy, `by_axis`, `by_answer_type`, method parameters, models, `memorize_wrapper` (true when memory is built by an LLM), `memorize_failures` and `consolidate_failures` (visits and checkpoints whose memory construction failed; a run with any is reported as not clean and the command exits with status 1) |
 | `run_settings.json` | the settings a resume must match: method, patient, method parameters, models and answering settings |
 | `memory_build.jsonl` | one row per visit: memorize outcome and timing |
 | `memory_trace.jsonl` | the method's memory events |

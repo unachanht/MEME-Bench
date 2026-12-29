@@ -116,7 +116,7 @@ def _answer_one(answerer, agent, q: Question) -> dict:
     return {
         "qid": q.qid, "qid_str": q.raw.get("qid"), "api_error": api_error,
         "error_cause": error_cause,
-        "axis": q.axis, "answer_type": q.answer_type, "grounding": q.grounding,
+        "axis": q.axis, "answer_type": q.answer_type,
         "ckpt_visit": q.ckpt_visit, "ckpt_date": q.ckpt_date,
         "n_tok": ctx.n_tok, "context_truncated": ctx.context_truncated,
         **evidence_diagnostic(
@@ -193,7 +193,7 @@ def rejudge_patient(method_name: str, patient: Patient, out_root: Path,
     rep = json.load(open(out_dir / "report.json", encoding="utf-8"))
     original_usage = rep.get("llm_usage", {})
     rep.update(build_report(rows, {k: v for k, v in rep.items() if k not in (
-        "total", "pass", "accuracy", "by_axis", "by_answer_type", "by_grounding",
+        "total", "pass", "accuracy", "by_axis", "by_answer_type",
         "evidence_truncated_count", "evidence_recall", "context_truncated_count",
         "errors", "judge_failures", "llm_usage")}, original_usage))
     rep["judge_model"] = getattr(judge_client, "model", judge_model)

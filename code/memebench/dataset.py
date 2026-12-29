@@ -57,10 +57,6 @@ class Question:
         return self.raw["question"]
 
     @property
-    def grounding(self) -> str:
-        return str(self.raw.get("grounding", "record"))
-
-    @property
     def evidence_visits(self) -> list[int]:
         return list(self.raw.get("evidence_visits", []))
 
