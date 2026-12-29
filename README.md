@@ -65,3 +65,7 @@ python -m memebench.run_eval --method bm25_rag --patient T01
 ```
 
 The model, endpoint, tokenizer and embedding settings in `backbone.yaml` and the `<...>` values in `methods.yaml` are left for you to choose. The method hyperparameters reported in Appendix A.7 of the paper are filled in and marked `paper setting (A.7)`. Results are written to `code/outputs/<method>_<answer_model>/<patient>/`; see [docs/EVALUATION.md](docs/EVALUATION.md). To evaluate your own data, point `memebench/configs/patients.yaml` at it.
+
+## License
+
+The code in this repository is released under the Apache License 2.0 ([LICENSE](LICENSE)). The third-party memory engines keep their own licenses ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
