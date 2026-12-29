@@ -1,0 +1,6 @@
+# Patient registry: every directory matching a glob is registered under its name. A directory needs
+# dialogues.jsonl and questions.jsonl (docs/DATA_FORMAT.md). Paths are relative to code/.
+# The default points at the fictional toy patients in data/toy/; point it at your own data to evaluate it.
+
+patient_globs:
+  - ../data/toy/*

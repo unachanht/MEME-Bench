@@ -1,0 +1,43 @@
+# evaluation outputs
+outputs/
+**/memory_snapshots/
+**/store/
+
+# engines downloaded by code/vendor/fetch_engines.sh
+code/vendor/HippoRAG/
+code/vendor/REMem/
+code/vendor/LightMem/
+code/vendor/amem/
+code/vendor/letta/
+code/vendor/MIRIX/
+code/vendor/memos/
+
+# MemOS services state and environment
+code/services/work/
+code/.venv_memos/
+.venv*/
+
+# data files (except toy data)
+data/*
+!data/toy/
+!data/toy/**
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+
+# Python build / test caches
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
