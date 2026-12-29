@@ -122,6 +122,3 @@ patients:                    # or explicit entries
 ```
 
 Check what was registered with `python -m memebench.run_eval --list-patients`.
-
-Annotations that a construction pipeline may produce, such as event or evidence chains, `meta` fields or per-turn
-`covers`, are not needed: the evaluation reads only the fields listed above.

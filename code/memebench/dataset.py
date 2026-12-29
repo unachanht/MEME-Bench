@@ -3,8 +3,8 @@
 Each patient directory holds `dialogues.jsonl` (one record per visit) and `questions.jsonl`
 (one record per question, carrying its checkpoint visit). Sessions are sorted by
 (date, visit_number) and records without turns are dropped. A visit is rendered as
-`=== Visit v{n} · {date} · {department} ===` followed by `Speaker: text` lines; annotation
-fields (`meta`, per-turn `covers`) never enter memory text. A question's checkpoint must
+`=== Visit v{n} · {date} · {department} ===` followed by `Speaker: text` lines; only the
+speaker and text of each turn enter memory text. A question's checkpoint must
 name an existing visit, and its checkpoint date must equal that visit's date.
 """
 from __future__ import annotations
